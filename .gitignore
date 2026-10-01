@@ -1,6 +1,6 @@
 # Reasonix 工具本地状态与配置
 .reasonix/
 reasonix.toml
-
+.trae-html-share-packages
 # 本地开发服务器脚本
 a.py
